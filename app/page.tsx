@@ -3,6 +3,7 @@
 import TimeCounter from "@/components/TimeCounter";
 import LoveList from "@/components/LoveList";
 import LoveLetter from "@/components/LoveLetter";
+import Footer from "@/components/Footer";
 import Link from "next/link";
 
 export default function Home() {
@@ -339,6 +340,7 @@ export default function Home() {
 
         <span className="thin-rule" style={{ marginTop: "30px" }} />
       </section>
+      <Footer />
     </main>
   );
 }
